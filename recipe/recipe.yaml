@@ -10,12 +10,6 @@ recipe:
 source:
   url: https://github.com/mingw-w64/mingw-w64/archive/refs/tags/v${{ version }}.tar.gz
   sha256: d71cc644cd5a37c337f2719f3e0c79d89e8d8d5fb9e2952a62d3fa23623dc137
-  patches:
-    - 0001-Allow-to-use-bessel-and-complex-functions-without-un.patch
-    - 0002-heades-add-full-name-winrt.patch
-    - 0003-use-pthread_compat.h-in-sched.h.patch
-    # https://github.com/mingw-w64/mingw-w64/commit/a0e69f7bc83a29b40e68355aac3e0c39b113b20f
-    - 0004-Fix-stack-guard-initialization.patch
 
 build:
   number: 0
