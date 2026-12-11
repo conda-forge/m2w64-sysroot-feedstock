@@ -22,6 +22,7 @@ popd
   --disable-dependency-tracking \
   --enable-idl \
   --without-widl \
+  --with-sysroot \
   --with-libraries=winpthreads
 
 make -j${CPU_COUNT}
