@@ -16,15 +16,15 @@ source:
     folder: source-mingw-w64-clang-aarch64-windows-default-manifest
 
   - url:
-      - https://repo.msys2.org/mingw/clangarm64/mingw-w64-clang-aarch64-headers-git-13.0.0.r91.gfc0b67305-1-any.pkg.tar.zst
-      - https://github.com/conda-forge/msys2-recipes/releases/download/20250618-clangarm64/mingw-w64-clang-aarch64-headers-git-13.0.0.r91.gfc0b67305-1-any.pkg.tar.zst
-    sha256: 57f33ec9b9596e5889ccee01c4a51079585817efa9a7a8f1d1796b9ebdee5249
+      - https://repo.msys2.org/mingw/clangarm64/mingw-w64-clang-aarch64-headers-git-13.0.0.r1.gb45abfec4-1-any.pkg.tar.zst
+      - https://github.com/conda-forge/msys2-recipes/releases/download/20250618-clangarm64/mingw-w64-clang-aarch64-headers-git-13.0.0.r1.gb45abfec4-1-any.pkg.tar.zst
+    sha256: ecc3c6fe5ea32bfcaa7d127c42715be8bc785bee56ce3032a65ad1fc997af67e
     folder: binary-mingw-w64-clang-aarch64-headers-git
 
   - url:
-      - https://repo.msys2.org/mingw/sources/mingw-w64-headers-git-13.0.0.r91.gfc0b67305-1.src.tar.zst
-      - https://github.com/conda-forge/msys2-recipes/releases/download/20250618-clangarm64/mingw-w64-headers-git-13.0.0.r91.gfc0b67305-1.src.tar.zst
-    sha256: 9d467597ee036ccf13f25b0508bae6c191b818e6b6c70fd64c5d43e93e96dafb
+      - https://repo.msys2.org/mingw/sources/mingw-w64-headers-git-13.0.0.r1.gb45abfec4-1.src.tar.zst
+      - https://github.com/conda-forge/msys2-recipes/releases/download/20250618-clangarm64/mingw-w64-headers-git-13.0.0.r1.gb45abfec4-1.src.tar.zst
+    sha256: a5bf5d0cfd98628d8c8220d99e814f644fc2ac2fe2098f3f53d7c13eb957c7cf
     folder: source-mingw-w64-clang-aarch64-headers-git
 
   - url:
@@ -52,15 +52,15 @@ source:
     folder: source-mingw-w64-clang-aarch64-libwinpthread-git
 
   - url:
-      - https://repo.msys2.org/mingw/clangarm64/mingw-w64-clang-aarch64-crt-git-13.0.0.r91.gfc0b67305-1-any.pkg.tar.zst
-      - https://github.com/conda-forge/msys2-recipes/releases/download/20250618-clangarm64/mingw-w64-clang-aarch64-crt-git-13.0.0.r91.gfc0b67305-1-any.pkg.tar.zst
-    sha256: 6bbaa84815dbcce572baed8590151ac4677a940dd7a2351631c23a322cc61042
+      - https://repo.msys2.org/mingw/clangarm64/mingw-w64-clang-aarch64-crt-git-13.0.0.r1.gb45abfec4-2-any.pkg.tar.zst
+      - https://github.com/conda-forge/msys2-recipes/releases/download/20250618-clangarm64/mingw-w64-clang-aarch64-crt-git-13.0.0.r1.gb45abfec4-2-any.pkg.tar.zst
+    sha256: 30dbcd14813d3a7099b950d68db2a32a69958cf3dcbdad620852aaee895e9d62
     folder: binary-mingw-w64-clang-aarch64-crt-git
 
   - url:
-      - https://repo.msys2.org/mingw/sources/mingw-w64-crt-git-13.0.0.r91.gfc0b67305-1.src.tar.zst
-      - https://github.com/conda-forge/msys2-recipes/releases/download/20250618-clangarm64/mingw-w64-crt-git-13.0.0.r91.gfc0b67305-1.src.tar.zst
-    sha256: e27d19ed1b620b3927ee9316d80e9f2bb18dd1fd31bd892110c6da625e703370
+      - https://repo.msys2.org/mingw/sources/mingw-w64-crt-git-13.0.0.r1.gb45abfec4-2.src.tar.zst
+      - https://github.com/conda-forge/msys2-recipes/releases/download/20250618-clangarm64/mingw-w64-crt-git-13.0.0.r1.gb45abfec4-2.src.tar.zst
+    sha256: 6f58fc8aad4a0a621d51fbb0591272273767e6321803c874a26c826d3083f60b
     folder: source-mingw-w64-clang-aarch64-crt-git
 
 build:
@@ -88,7 +88,7 @@ outputs:
         Default Windows application manifest (mingw-w64)
 
   - name: mingw-w64-clang-aarch64-headers-git
-    version: 13.0.0.r91.gfc0b67305.1
+    version: 13.0.0.r1.gb45abfec4.1
     script: install_pkg.bat  # [build_platform.startswith("win-")]
     script: install_pkg.sh   # [not build_platform.startswith("win-")]
     build:
@@ -147,7 +147,7 @@ outputs:
         MinGW-w64 winpthreads library (mingw-w64)
 
   - name: mingw-w64-clang-aarch64-crt-git
-    version: 13.0.0.r91.gfc0b67305.1
+    version: 13.0.0.r1.gb45abfec4.2
     script: install_pkg.bat  # [build_platform.startswith("win-")]
     script: install_pkg.sh   # [not build_platform.startswith("win-")]
     build:
@@ -166,7 +166,7 @@ outputs:
         MinGW-w64 CRT for Windows (mingw-w64)
 
   - name: m2w64-sysroot_win-arm64
-    version: 13.0.0.r91.gfc0b67305.1
+    version: 13.0.0.r1.gb45abfec4.2
     build:
       noarch: generic
     requirements:
